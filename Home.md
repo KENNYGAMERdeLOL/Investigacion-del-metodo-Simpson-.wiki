@@ -190,3 +190,58 @@ $$</p>
 }</pre></div><!--EndFragment-->
 </body>
 </html>
+Resultados Esperados
+
+Al ejecutar CalculoError.sc, deberías ver una salida similar a:
+
+======================================================================
+CÁLCULO DE ERRORES
+======================================================================
+Integral 1   | Esperado: 7.330000 | Obtenido: 7.333333 | Error: 0.003333
+Integral 2   | Esperado: 8.000000 | Obtenido: 8.000000 | Error: 0.000000
+Integral 3   | Esperado: 3.333000 | Obtenido: 3.333333 | Error: 0.000333
+Integral 4   | Esperado: 1.098610 | Obtenido: 1.098612 | Error: 0.000002
+Integral 5   | Esperado: 1.718280 | Obtenido: 1.718282 | Error: 0.000002
+Integral 6   | Esperado: 0.828427 | Obtenido: 0.828427 | Error: 0.000000
+Integral 7   | Esperado: 0.785398 | Obtenido: 0.785398 | Error: 0.000000
+======================================================================
+
+🧠 Conceptos de Programación Funcional Aplicados
+1. Higher Order Functions (Funciones de Orden Superior)
+
+La función integracion es una HOF porque:
+
+    Recibe una función como parámetro: f: Double => Double
+    Permite abstraer el comportamiento (la función a integrar)
+    Promueve la reutilización de código
+
+2. Funciones Lambda
+
+Todas las funciones matemáticas se definen como expresiones lambda:
+
+val f = (x: Double) => -pow(x, 2) + 8*x - 12
+
+3. Inmutabilidad
+
+Todas las variables son declaradas con val (inmutables), siguiendo el paradigma funcional.
+4. Composición de Funciones
+
+Las funciones se componen de manera natural:
+
+calcularError(esperado, integracion(a, b, f))
+
+📚 Fundamento Matemático
+
+El método de Simpson 1/3 se basa en aproximar la función mediante una parábola (polinomio de grado 2) que pasa por tres puntos:
+
+    Punto inicial: (a, f(a))
+    Punto medio: (x̄, f(x̄))
+    Punto final: (b, f(b))
+
+La integral de esta parábola se calcula exactamente, proporcionando una buena aproximación de la integral real.
+
+Ventajas:
+
+    Mayor precisión que el método del trapecio
+    Exacto para polinomios de grado ≤ 3
+    Error del orden O(h⁵) donde h = b - a
