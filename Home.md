@@ -194,17 +194,12 @@ Resultados Esperados
 
 Al ejecutar CalculoError.sc, deberías ver una salida similar a:
 
-======================================================================
+
 CÁLCULO DE ERRORES
-======================================================================
-Integral 1   | Esperado: 7.330000 | Obtenido: 7.333333 | Error: 0.003333
-Integral 2   | Esperado: 8.000000 | Obtenido: 8.000000 | Error: 0.000000
-Integral 3   | Esperado: 3.333000 | Obtenido: 3.333333 | Error: 0.000333
-Integral 4   | Esperado: 1.098610 | Obtenido: 1.098612 | Error: 0.000002
-Integral 5   | Esperado: 1.718280 | Obtenido: 1.718282 | Error: 0.000002
-Integral 6   | Esperado: 0.828427 | Obtenido: 0.828427 | Error: 0.000000
-Integral 7   | Esperado: 0.785398 | Obtenido: 0.785398 | Error: 0.000000
-======================================================================
+
+<img width="1024" height="1024" alt="Gemini_Generated_Image_bt3hogbt3hogbt3h" src="https://github.com/user-attachments/assets/8dde0a1f-33b8-4b04-aaf3-97db08a1e216" />
+
+
 
 🧠 Conceptos de Programación Funcional Aplicados
 1. Higher Order Functions (Funciones de Orden Superior)
